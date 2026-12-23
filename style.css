@@ -1,0 +1,139 @@
+/* Main Body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #444;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    background-color: #e75480;
+    color: white;
+    padding: 30px;
+    margin: 0;
+    font-size: 35px;
+}
+
+/* Sub Heading */
+h2 {
+    color: #d63384;
+    margin-top: 30px;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #d1ced0;
+    padding: 18px;
+}
+
+/* Menu Links */
+nav a {
+    color: rgb(172, 60, 125);
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 17px;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background-color: #e75480;
+    border-radius: 5px;
+}
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid white;
+}
+
+/* Education Table */
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #e75480;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #e75480;
+}
+
+/* Contact Form */
+form {
+    background-color: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #e75480;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #e75480;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c2185b;
+}
+/* Home Header Logo */
+
+.site-header {
+    background-color: #e75480;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.site-header img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.site-header h1 {
+    background: none;
+    padding: 0;
+    margin: 0;
+    font-size: 30px;
+}
